@@ -1,0 +1,370 @@
+#navbar{
+    display: flex;
+    border: 0px solid;
+    height: 50px;
+    align-items: center;
+    padding: 20px;
+    margin-top: 0px;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    background-color: white;
+    box-shadow: 0px 0px 1px 0px;
+    
+}
+#logo{
+    width: 10%;
+}
+#logo>img{
+    height: 85px;
+    width: 90%;
+}
+#address{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    
+}
+#address>button{
+border: 0px solid;
+background-color: white;
+height: 100%;
+}
+#searchbar{
+width: 70%;
+height: 100%;
+display: flex;
+
+
+}
+#searchbar>input{
+    width: 100%;
+    height: 100%;
+    border: 1px solid;
+    border: 0px;
+    border-left: 0px;
+    border-bottom-right-radius: 11px;
+    border-top-right-radius: 11px;
+    background-color: rgb(235, 233, 233);
+
+}
+#searchbar>i{
+    height: 100%;
+    border: 0px solid;
+    align-content: center;
+    border-right: 0px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    padding-left: 15px;
+    border-bottom-left-radius: 11px;
+    border-top-left-radius: 11px;
+    background-color: rgb(235, 233, 233);
+
+}
+#login{
+width: 10%;
+height: 100%;
+align-content: center;
+}
+#login>button{
+    width: 100%;
+    height: 80%;
+    border: 0px solid;
+    background-color: white;
+    text-size-adjust: inherit;
+    border-radius: 11px;
+    font-size:large;
+}
+#cart{
+    width: 10%;height: 100%;
+    align-content: center;
+}
+#cart>button{
+    width: 100%;height: 80%;
+    color: white;
+    background-color: rgb(233, 231, 231);
+    border: 0px solid;
+    border-radius: 11px;
+    font-size:large;
+    text-size-adjust: inherit;
+}
+
+
+
+
+
+body{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+#layer1{
+     display: flex;
+    align-content: center;
+    justify-content: center;
+    width: 1000px;
+    padding-bottom: 0%;
+    padding-top: 100px;
+
+}
+#img1{
+    
+    height: 250px;
+    width: 70%;
+}
+#layer2{
+    display: flex;
+    width: 70%;
+    flex-direction: row;
+   
+}
+#img2,#img3,#img4{
+    height: 200px;
+    width: 350px;
+    padding: 10px;
+}
+
+
+#layer3{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+
+#row1,#row2{
+    display: flex;
+    flex-direction: row;
+}
+#row1>div>img,#row2>div>img{
+    height: 200px;
+}
+
+
+#layer4{
+    display: flex;
+    width: 70%;
+    font-family: sans-serif;
+    justify-content: space-between;
+}
+.seeall{
+    color: green;
+}
+
+
+
+#layer5{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 70%;
+    font-family: sans-serif;
+}
+#layer5>div{
+    box-shadow: 0px 0px 1px 0.1px rgb(159, 158, 158);
+    height: 270px;
+    width: 170px;
+    border-radius: 10px;
+    border: 0.1px solid rgb(225, 222, 222);
+}
+#layer5>div>img{
+    height: 50%;
+    width: 100%;
+}
+.mins{
+    background-color: rgb(241, 239, 239);
+    border-radius: 5px;
+    width: 25%;
+    height: 5%;
+    align-content: center;
+    font-size: 50%;
+    padding-left: 5px;
+}
+
+.weight{
+    color: gray;
+    font-family: sans-serif;
+    font-size: x-small;
+}
+.lay5{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.add{
+    color: green;
+    border: 1px solid green;
+    border-radius: 5px;
+    padding: 9px;
+    display: flex;
+    justify-content: center;
+    font-size: x-small;
+    width: 20%;
+    height: 10%;
+}
+#layer5b1,#layer5b2,#layer5b3,#layer5b4{
+    padding: 10px;
+}
+#layer6,#layer8,#layer10,#layer12{
+    display: flex;
+    width: 70%;
+    font-family: sans-serif;
+    justify-content: space-between;
+}
+
+#layer7{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 70%;
+    font-family: sans-serif;
+}
+#layer7b1,#layer7b2,#layer7b3,#layer7b4,#layer7b5,#layer7b6{
+    padding: 10px;
+}
+#layer7>div{
+    box-shadow: 0px 0px 1px 0.1px rgb(159, 158, 158);
+    border: 0.1px solid rgb(225, 222, 222);
+    height: 270px;
+    width: 170px;
+    border-radius: 10px;
+}
+#layer7>div>img{
+    height: 50%;
+    width: 100%;
+}
+
+#layer9{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 70%;
+    font-family: sans-serif;
+}
+#layer9b1,#layer9b2,#layer9b3,#layer9b4,#layer9b5,#layer9b6{
+    padding: 10px;
+}
+#layer9>div{
+    box-shadow: 0px 0px 1px 0.1px rgb(159, 158, 158);
+    border: 0.1px solid rgb(225, 222, 222);
+    height: 270px;
+    width: 170px;
+    border-radius: 10px;
+}
+#layer9>div>img{
+    height: 50%;
+    width: 100%;
+}
+
+#layer11{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 70%;
+    font-family: sans-serif;
+}
+#layer11b1,#layer11b2,#layer11b3,#layer11b4,#layer11b5,#layer11b6{
+    padding: 10px;
+}
+#layer11>div{
+    box-shadow: 0px 0px 1px 0.1px rgb(159, 158, 158);
+    border: 0.1px solid rgb(225, 222, 222);
+    height: 270px;
+    width: 170px;
+    border-radius: 10px;
+}
+#layer11>div>img{
+    height: 50%;
+    width: 100%;
+}
+
+#layer13{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 70%;
+    font-family: sans-serif;
+}
+#layer13b1,#layer13b2,#layer13b3,#layer13b4,#layer13b5{
+    padding: 10px;
+}
+#layer13>div{
+    box-shadow: 0px 0px 1px 0.1px rgb(159, 158, 158);
+    border: 0.1px solid rgb(225, 222, 222);
+    height: 270px;
+    width: 170px;
+    border-radius: 10px;
+}
+#layer13>div>img{
+    height: 50%;
+    width: 100%;
+}
+
+
+
+
+
+
+#finalayer{
+    font-family: sans-serif;
+    height: 500px;
+    width: 1000px;
+    width: 70%;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+}
+#finalayer1{
+    height: 100%;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+}
+#finalayer2{
+    height: 100%;
+    width: 60%;
+}
+ul li{
+    list-style: none;
+    padding-bottom: 5px;
+    color: grey;
+}
+#finalayerchild1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+#finalayerchild2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+#finalayer2div1{
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+}
+
+
+
+
+#logo1{
+    color: rgb(165, 164, 164);
+}
+#logo2{
+color: gray;
+}
+
+#thefinale{
+    color: gray;
+
+}

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Blinkit.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav id="navbar">
+        <section id="logo"><img
+                src="data:image/jpeg;base64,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"
+                alt=""></section>
+        <section id="address"><button><b>Delivery in 8 minutes</b>
+                <p>325,Gandhi Road,Tirupati <i class="fa-solid fa-caret-down"></i></p>
+            </button></section>
+        <section id="searchbar"><i class="fa-solid fa-magnifying-glass"></i><input type="text"></section>
+        <section id="login"><button>Login</button></section>
+        <section id="cart"><button disabled><i class="fa-solid fa-cart-shopping"></i>My Cart</button></section>
+    </nav>
+
+    <section id="layer1"></section> <img id="img1"
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=2700/layout-engine/2022-05/Group-33704.jpg"
+        alt="">
+    <section id="layer2">
+        <div><img id="img2"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
+                alt=""></div>
+        <div><img id="img3"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/Pet-Care_WEB.jpg"
+                alt=""></div>
+        <div><img id="img4"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-03/babycare-WEB.jpg"
+                alt=""></div>
+    </section>
+
+    <section id="layer3">
+        <section id="row1">
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-12/paan-corner_web.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-2_10.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-3_9.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-4_9.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-5_4.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-6_5.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-7_3.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-8_4.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2025-11/Slice-7-1_0.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-10.png"
+                    alt=""></div>
+
+        </section>
+        <section id="row2">
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-11.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-12.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-13.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-14.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-15.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-16.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-17.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-18.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-19.png"
+                    alt=""></div>
+            <div><img
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-20.png"
+                    alt=""></div>
+
+        </section>
+
+    </section>
+
+
+    <section id="layer4">
+        <div>
+            <h1>Dairy, Bread & Eggs</h1>
+        </div>
+        <div class="seeall">
+            <h3>see all</h3>
+        </div>
+    </section>
+
+
+    <section id="layer5">
+
+        <div id="layer5b1"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3c202ae1-62b7-4789-8876-4800783351b5.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer5b2"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/bb9464ff-8ffb-4a8d-8306-cf78a2f85c80.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+
+        <div id="layer5b3"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5ad5edf0-b230-427b-9026-94f273073298.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+
+        <div id="layer5b4"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3bceea95-bd98-4be6-b82e-b77bdb9f2ecc.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="layer6">
+        <div>
+            <h1>Rolling paper & tobacco</h1>
+        </div>
+        <div class="seeall">
+            <h3>see all</h3>
+        </div>
+    </section>
+
+    <section id="layer7">
+        <div id="layer7b1"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/45d1fa15-a996-4dd8-b701-4ea99fec93f7.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer7b2"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/1eae9060-c109-4621-8f5c-d153c00dd64f.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+
+        <div id="layer7b3"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c70c9ac8-00d3-49ba-9107-09bab824a548.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer7b4"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/497b0d54-d159-4ddb-91ec-27915ea8a028.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer7b5"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/28dde12b-f083-4d32-9e48-a5c015ce789c.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer7b6"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/1ddec1da-514b-4b9e-a37e-ca9f82d61d4d.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <section id="layer8">
+        <div>
+            <h1>Snacks & Munchies</h1>
+        </div>
+        <div class="seeall">
+            <h3>see all</h3>
+        </div>
+    </section>
+
+
+    <section id="layer9">
+        <div id="layer9b1"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/d37af8d0-d2dc-4a65-81e1-29ba04c88fd3.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer9b2"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/65ad539e-1799-4106-a713-fa486c28d965.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+
+        <div id="layer9b3"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/1ae5178b-a790-4ba6-bf12-d1bf355ec09d.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer9b4"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/121b7152-6861-4725-a9be-e58029908f73.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer9b5"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2ccf2e15-eb41-41f0-b05e-bf4aa837518b.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer9b6"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/de4113ad-02c0-462d-a7e7-dbdd34846d6d.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+    <section id="layer10">
+        <div>
+            <h1>Hookah</h1>
+        </div>
+        <div class="seeall">
+            <h3>see all</h3>
+        </div>
+    </section>
+
+
+    <section id="layer11">
+        <div id="layer11b1"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/def7d008-d975-4007-9d6c-7ece3c788f2b.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer11b2"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/fee6064a-0717-4381-8744-3eea3c3dfea6.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+
+        <div id="layer11b3"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/64a073ac-b1a6-4299-a78f-d237cf13d477.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer11b4"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/eaefddd0-768f-4fe2-acaf-faef5d827730.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer11b5"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/8b6de978-4424-4350-a588-53fe8ce4d3a5.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer11b6"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4b68a346-c80f-48de-9a5f-556fb75db7bd.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="layer12">
+        <div>
+            <h1>Cold Drinks & Juices</h1>
+        </div>
+        <div class="seeall">
+            <h3>see all</h3>
+        </div>
+    </section>
+
+
+    <section id="layer13">
+        <div id="layer13b1"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/aec9ed27-738e-4655-b281-ebeea63c86ad.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer13b2"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/08267df3-b660-48f2-96c2-0feac04b88ec.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+
+        <div id="layer13b3"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0a7d0307-db38-457a-ac69-03a1a9167d9f.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer13b4"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e0d1ce35-755c-4c40-8c95-ec805d582e2b.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+        <div id="layer13b5"><img
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/02ff5154-3230-4089-9cc2-f0633cd4bdc6.png"
+                alt="">
+            <div class="mins"><i class="fa-solid fa-stopwatch"></i><b>8 MINS</b></div>
+            <p>Kraft Parmesan Grated Cheese</p>
+            <p class="weight">85 g</p>
+            <div class="lay5">
+                <div>&#8377 649 </div><b class="add">ADD</b>
+            </div>
+        </div>
+
+
+
+    </section>
+
+    <section id="finalayer">
+        <div id="finalayer1">
+            <div><h3>Useful Links</h3></div>
+
+            <div id="finalayerchild1">
+                <ul>
+                    <li>Blog</li>
+                    <li>Privacy</li>
+                    <li>Terms</li>
+                    <li>FAQs</li>
+                    <li>Security</li>
+                    <li>Contact</li>
+                </ul>
+                <ul>
+                    <li>Partner</li>
+                    <li>Franchise</li>
+                    <li>Seller</li>
+                    <li>Warehouse</li>
+                    <li>Deliver</li>
+                    <li>Resources</li>
+                </ul>
+                <ul>
+                    <li>Recipes</li>
+                    <li>Bistro</li>
+                    <li>District</li>
+                </ul>
+            </div>
+        </div>
+
+
+        <div id="finalayer2">
+            <div id="finalayer2div1">
+                <h3>Categories</h3>
+                <div class="seeall">
+                    <h3>see all</h3>
+                </div>
+            </div>
+
+            <div id="finalayerchild2">
+                <ul>
+                    <li>Vegetables & Fruits</li>
+                    <li>Cold Drinks & Juices</li>
+                    <li>Bakery & Biscuits</li>
+                    <li>Dry Fruits, Masala & Oil</li>
+                    <li>Paan Corner</li>
+                    <li>Pharma & Wellness</li>
+                    <li>Personal Care</li>
+                    <li>Kitchen & Dining</li>
+                    <li>Stationery Needs</li>
+                    <li>Print Store</li>
+                </ul>
+                <ul>
+                    <li>Dairy & Breakfast</li>
+                    <li>Instant & Frozen Food</li>
+                    <li>Sweet Tooth</li>
+                    <li>Sauces & Spreads</li>
+                    <li>Organic & Premium</li>
+                    <li>Cleaning Essentials</li>
+                    <li>Pet Care</li>
+                    <li>Fashion & Accessories</li>
+                    <li>Books</li>
+                    <li>E-Gift Cards</li>
+                </ul>
+                <ul>
+                    <li>Munchies</li>
+                    <li>Tea, Coffee & Milk Drinks</li>
+                    <li>Atta, Rice & Dal</li>
+                    <li>Chicken, Meat & Fish</li>
+                    <li>Baby Care</li>
+                    <li>Home Furnishing & Decor</li>
+                    <li>Beauty & Cosmetics</li>
+                    <li>Electronics & Electricals</li>
+                    <li>Toys & Games</li>
+                    <li>Rakhi Gifts</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section id="logos">
+    <div id="logo1">© Blink Commerce Private Limited, 2016-2025</div>
+    <div id="logo2">Download App</div>
+    <div id="logo3"></div>
+    <div id="logo4"></div>
+    <div id="logo5"></div>
+    <div id="logo6"></div>
+    <div id="logo7"></div>
+    <div id="logo8"></div>
+    <div id="logo9"></div>
+        
+    </section>
+    <section id="thefinale">
+        “Blinkit” is owned & managed by "Blink Commerce Private Limited" and is not related, linked or interconnected in whatsoever manner or nature, to “GROFFR.COM” which is a real estate services business operated by “Redstone Consultancy Services Private Limited”.
+    </section>
+
+
+
+</body>
+
+</html>
